@@ -7,4 +7,10 @@ public class AppTest {
     void sampleTest() {
         assertTrue(true);
     }
+
+    
+    @Test
+    void anotherTest() {
+        assertTrue(true);
+    }
 }
